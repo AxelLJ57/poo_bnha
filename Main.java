@@ -12,10 +12,10 @@ public class Main {
         Personaje ochako=new Personaje();
         ochako.nombre="Ochako Uraraka";
         ochako.nombre_HeroeVillano="Uravity";
-        deku.edad=15;
-        deku.clasificacion="Heroe";
-        deku.don="Gravedad cero";
-        deku.mostrarInfo();
-        deku.mostrarpoder();
+        ochako.edad=15;
+        ochako.clasificacion="Heroe";
+        ochako.don="Gravedad cero";
+        ochako.mostrarInfo();
+        ochako.mostrarpoder();
     }
 }
