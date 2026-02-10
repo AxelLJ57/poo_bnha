@@ -1,3 +1,18 @@
 public class Personaje {
     String nombre;
+    String nombre_HeroeVillano;
+    int edad;
+    String clasificacion;
+    String don;
+    public void mostrarInfo(){
+        System.out.println("Nombre "+nombre);
+        System.out.println("Nombre de herore/villano "+nombre_HeroeVillano);
+        System.out.println("Edad "+edad);
+        System.out.println("Clasificación "+clasificacion);
+    }
+    public void mostrarpoder(){
+        System.out.println(nombre_HeroeVillano+ "su habilidad es "+don);
+    }
+    
+
 }
