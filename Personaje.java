@@ -6,7 +6,7 @@ public class Personaje {
     String don;
     public void mostrarInfo(){
         System.out.println("Nombre "+nombre);
-        System.out.println("Nombre de herore/villano "+nombre_HeroeVillano);
+        System.out.println("Nombre de heroe/villano "+nombre_HeroeVillano);
         System.out.println("Edad "+edad);
         System.out.println("Clasificacion "+clasificacion);
     }

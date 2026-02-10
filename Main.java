@@ -17,5 +17,23 @@ public class Main {
         ochako.don="Gravedad cero";
         ochako.mostrarInfo();
         ochako.mostrarpoder();
+
+        Personaje shigaraki=new Personaje();
+        shigaraki.nombre="Shigaraki Tomure";
+        shigaraki.nombre_HeroeVillano="Shigaraki";
+        shigaraki.edad=21;
+        shigaraki.clasificacion="Villano";
+        shigaraki.don="Deterioro";
+        shigaraki.mostrarInfo();
+        shigaraki.mostrarpoder();
+
+        Personaje toga=new Personaje();
+        toga.nombre="Himiko Toga";
+        toga.nombre_HeroeVillano="Himiko Toga";
+        toga.edad=17;
+        toga.clasificacion="Villano";
+        toga.don="Transformacion";
+        toga.mostrarInfo();
+        toga.mostrarpoder();
     }
 }
